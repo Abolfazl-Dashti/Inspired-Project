@@ -1,0 +1,258 @@
+fileFormatVersion: 2
+guid: 478299db887c44e4abe20e7b72e3ad33
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2264122456027952316
+    second: Level_44_0
+  - first:
+      213: -1186213071820755483
+    second: Level_44_1
+  - first:
+      213: -4264299065553422638
+    second: Level_44_2
+  - first:
+      213: -2071123469626235436
+    second: Level_44_3
+  - first:
+      213: -5236385493244188185
+    second: Level_44_4
+  - first:
+      213: -8228907182013590752
+    second: Level_44_5
+  - first:
+      213: -6700225302353727222
+    second: Level_44_6
+  - first:
+      213: -5886837813181087900
+    second: Level_44_7
+  - first:
+      213: 3123822609702906893
+    second: Level_44_8
+  - first:
+      213: -1908432693135803469
+    second: Level_44_9
+  - first:
+      213: 4456269608040970258
+    second: Level_44_10
+  - first:
+      213: 2064439483212964927
+    second: Level_44_11
+  - first:
+      213: 5807476276539395230
+    second: Level_44_12
+  - first:
+      213: 6021444320682362671
+    second: Level_44_13
+  - first:
+      213: 5751703637162455404
+    second: Level_44_14
+  - first:
+      213: -6082362612313205183
+    second: Level_44_15
+  - first:
+      213: 1696656968744941642
+    second: Level_44_16
+  - first:
+      213: -718447049713811283
+    second: Level_44_17
+  - first:
+      213: -9011532143375200927
+    second: Level_44_18
+  - first:
+      213: -3678822493028006124
+    second: Level_44_19
+  - first:
+      213: 202126610195108818
+    second: Level_44_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Level_44_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 711
+        width: 2048
+        height: 570
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 283, y: 1, z: 6, w: 387}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b08704f983490e0800000000000000
+      internalID: -2264122456027952316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level_44_5
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 158
+        width: 196
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0235b6e348c0dcd80800000000000000
+      internalID: -8228907182013590752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 718067d7568896d4f8e25f88a2b08d10
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Level_44_0: -2264122456027952316
+      Level_44_1: -1186213071820755483
+      Level_44_10: 4456269608040970258
+      Level_44_11: 2064439483212964927
+      Level_44_12: 5807476276539395230
+      Level_44_13: 6021444320682362671
+      Level_44_14: 5751703637162455404
+      Level_44_15: -6082362612313205183
+      Level_44_16: 1696656968744941642
+      Level_44_17: -718447049713811283
+      Level_44_18: -9011532143375200927
+      Level_44_19: -3678822493028006124
+      Level_44_2: -4264299065553422638
+      Level_44_20: 202126610195108818
+      Level_44_3: -2071123469626235436
+      Level_44_4: -5236385493244188185
+      Level_44_5: -8228907182013590752
+      Level_44_6: -6700225302353727222
+      Level_44_7: -5886837813181087900
+      Level_44_8: 3123822609702906893
+      Level_44_9: -1908432693135803469
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
